@@ -1,0 +1,29 @@
+# awesome-chatgpt-trading 的 Codex 项目配置。
+# 只有把本项目标记为受信任之后，Codex 才会读取这个文件。
+#
+# 可选：Alpaca 官方 MCP 服务器（https://github.com/alpacahq/alpaca-mcp-server，MIT），
+# 让 Codex 能读取你的 Alpaca 模拟账户、持仓和市场数据。
+# 在你把下面的 enabled 设为 true 之前，它一直是关闭的。克隆本仓库绝不会启动任何交易工具。
+#
+# 打开之前：
+#   1. 安装 uv（它提供 uvx）：https://docs.astral.sh/uv/getting-started/installation/
+#   2. 在 https://app.alpaca.markets/paper/dashboard/overview 创建一个免费的模拟账户
+#   3. 在启动 Codex 的 shell 里导出你的模拟盘密钥（绝不要写进这个文件）：
+#        export ALPACA_API_KEY=...      # 模拟盘 key
+#        export ALPACA_SECRET_KEY=...   # 模拟盘 secret
+#   4. 设置 enabled = true，重启 Codex，运行 /mcp 确认它已列出。
+
+[mcp_servers.alpaca]
+enabled = false
+command = "uvx"
+args = ["alpaca-mcp-server"]
+# 密钥只按变量名从你的环境中传入，这里绝不保存它们的值。
+env_vars = ["ALPACA_API_KEY", "ALPACA_SECRET_KEY"]
+# 每次调用工具前都先询问，确保任何订单在你看到之前都不会发出。
+default_tools_approval_mode = "prompt"
+
+[mcp_servers.alpaca.env]
+# "true" = 模拟交易（不动真钱）。"false" = 在你的实盘账户上动用真钱。请保持 "true"。
+ALPACA_PAPER_TRADE = "true"
+# 可选：限制可用工具。去掉 "trading" 可让服务器变为只读。
+ALPACA_TOOLSETS = "account,trading,assets,stock-data,news"
