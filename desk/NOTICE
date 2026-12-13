@@ -1,0 +1,20 @@
+OpenAI TradingAgents（desk/）与本仓库其余部分一样，采用 MIT 许可（见 ../LICENSE）。
+
+它会把下列项目作为独立工具安装并运行；这些项目的代码没有被复制进本文件夹：
+- HKUDS/Vibe-Trading (vibe-trading-ai) - MIT License - https://github.com/HKUDS/Vibe-Trading
+- TauricResearch/TradingAgents (@tauric/tradingagents) - Apache License 2.0 - https://github.com/TauricResearch/TradingAgents
+- virattt/ai-hedge-fund (aihf)，可选 - MIT License - https://github.com/virattt/ai-hedge-fund
+- openai/openai-agents-python (openai-agents) - MIT License - https://github.com/openai/openai-agents-python
+- alpacahq/alpaca-mcp-server，可选，供 Codex 使用 - MIT License - https://github.com/alpacahq/alpaca-mcp-server
+
+mandates/committee.yaml 沿用了 ai-hedge-fund 的 hedge_fund/fund/example.yaml 的授权格式（MIT）。
+移植自原作者自己的 Gemini TradingAgents 项目（MIT）。
+
+交易法则（openai_tradingagents/laws.py、paper.py）：只借鉴思路，没有复制代码，来源如下
+- voyager67/JaneStreet-Agentic-Skills (Apache-2.0)：交易前检查、失败即拒绝、冻结限额。
+- EnriqueKhai/JaneStreetETC22 (BSD-3-Clause)：每个标的、每个方向只挂一笔订单。
+- RasmusCodes/figgie-bot (MIT)：绝不支付高于期望值的价格。
+- scaomath/kaggle-jane-street 和 evgeniavolkova/kagglejanestreet（未注明许可；只借鉴思路）：带隔离期的
+  清洗式滚动前进验证。
+引自 Jane Street 公开资料以及 Agustin Lebron 所著 The Laws of Trading (Wiley, 2019) 的内容，都是用于署名的简短
+引用。本项目与 Jane Street 或 OpenAI 无隶属关系，也未获其认可。
