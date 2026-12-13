@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+venv/
+.env
+*.png
+data/
+results/
+.DS_Store
+.ipynb_checkpoints/
+
+!assets/*.png
