@@ -1,0 +1,39 @@
+awesome-chatgpt-trading（中文整理）
+Copyright (c) 2026 @51bodila (https://x.com/51bodila) — 原作
+Chinese adaptation © 2026 @waveking1314 / Allencake — 中文整理与改编
+
+.agents/ 下的 Codex skills 与 .codex/ 下的代理配置计为代码。
+
+本仓库使用双许可：
+
+1. 代码：`code/`、`desk/`、`scripts/`、`.agents/`、`.codex/` 及其他源代码，采用 MIT License（见下）。
+
+2. 文案：其余文件（Markdown、文本、表格、提示词）采用 Creative Commons Attribution 4.0 International（CC BY 4.0）：
+   https://creativecommons.org/licenses/by/4.0/
+   可分享、可改编，须署名并说明是否有改动，例如：
+   "Based on awesome-chatgpt-trading by @51bodila
+    (https://github.com/51bodila/awesome-chatgpt-trading),
+    with Chinese translation and adaptation; changes were made."
+
+第三方名称、商标与外链网站归各自权利人。引用的研究论文仅作参考，正文未转载原文。
+
+-------------------------------------------------------------------------------
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
